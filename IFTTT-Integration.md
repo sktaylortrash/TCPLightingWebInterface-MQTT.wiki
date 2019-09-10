@@ -34,7 +34,8 @@ The default external port assumes HTTPS on 443. If for some reason you need to c
 # Creating an IFTTT applet
 > Before beginning you need an account with [IFTTT](https://ifttt.com)
 
-1. Go to [IFTTT.com](https://ifttt.com) click on ![](https://user-images.githubusercontent.com/23568795/34077705-04a42cde-e2d0-11e7-972e-2573eb6ceb4f.png) then ![](https://user-images.githubusercontent.com/23568795/34077706-04bcc4c4-e2d0-11e7-95cd-29f6beffd739.png)
+1. Go to [IFTTT.com](https://ifttt.com) click on ![GetMore](https://user-images.githubusercontent.com/23568795/64641002-79afe000-d3c8-11e9-98d0-ca930078b839.png) then scroll down to find ![CreateYourOwn](https://user-images.githubusercontent.com/23568795/64641080-a4019d80-d3c8-11e9-999c-730b585bc78f.png)
+
 
 2. Then click on +this
 
