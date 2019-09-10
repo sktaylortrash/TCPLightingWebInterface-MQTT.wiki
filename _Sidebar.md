@@ -10,4 +10,5 @@
    * [Standalone Server](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/StandalonePi)
    * [Multi-Use Server](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/MultiUsePi)
 * Additional Project Information
+  * [Home Assistant Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/HASS-Integration)
   * [API Command List](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Project-API)
