@@ -14,7 +14,7 @@ $ENABLE_HA_DISCO = 1;		        // Enable MQTT Publishing of Home Assistant Disco
 $HASSTopic_id = "homeassistant";	// Topic prefix for Home Assistant Discovery Topics - this must match with HASS
 ```
 ## Python Subscriber Script Generation
-Once your lights are setup in TCP Connected bridge. You would run http://webInterfaceIP/MQTTGenerator.php  This will generate the python subscriber file mqtt_sub.py  - To run it you need the python modules - paho.mqtt.client and requests.  
+Once your lights are setup in TCP Connected bridge. You would run http://lighting.local/MQTTGenerator.php  This will generate the python subscriber file mqtt_sub.py  - To run it you need the python modules - paho.mqtt.client and requests.  
 ### The generator only ever needs to be run again if you change the names of lights or add/remove bulbs
 
 You can trigger the script however you like. I generally create a service for scripts like this so they always run on restart. https://tecadmin.net/setup-autorun-python-script-using-systemd/ My service definition looks like this.
@@ -42,7 +42,7 @@ To create cron job login to your system. At the command line enter the following
 
 Once in the crontab, add the following line: (Adjust the URI to match your install
 
-`*/5 * * * * lynx -dump https://lighting.taylortrash.com/mqttstate.php`
+`*/5 * * * * lynx -dump https://lighting.local/mqttstate.php`
 
 ## Topics
 There are 4 topics for each bulb On/Off, State, Brightness, Brightness State. They follow the format of. Note the light prefix can be changed in config.inc.php
@@ -70,4 +70,9 @@ These lights can easily be integrated into Home Assistant with YAML. For example
 ```
 
 Additionally there is developmental support for HA MQTT Discovery. This is done through the php page mqttdiscovery.php As HA doesn't retain discovered devices on restart I have chosen to also run this page as a cron job every 5 minutes ie.
-`*/5 * * * * lynx -dump https://lighting.taylortrash.com/mqttdiscovery.php`
+
+`*/5 * * * * lynx -dump https://lighting.local/mqttdiscovery.php`
+
+
+
+#### You are now ready to move on to [Scheduler Configuration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler)
