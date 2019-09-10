@@ -3,6 +3,7 @@
   * [Installation for Apache on Raspbian](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Installation-for-Apache-on-Raspbian)
   * [config.inc.php Customization](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/ConfigFileCustomization)
   * [Syncing the Gateway](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Syncing-the-Gateway)
+  * [Enabling MQTT](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT)
   * [Setting Up The Scheduler](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler)
   * [IFTTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/IFTTT-Integration)
 * [Pi Setup Walk-through](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Raspberry-Pi-Setup)
