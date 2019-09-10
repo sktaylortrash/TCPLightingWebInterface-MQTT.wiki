@@ -9,5 +9,6 @@ Basic instructions are also provided for a windows based installation using the 
   * [Installation for Apache on Raspbian](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Installation-for-Apache-on-Raspbian)
   * [config.inc.php Customization](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Configuration-and-Gateway-Sync#configincphp-customization)
   * [Syncing the Gateway](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Configuration-and-Gateway-Sync#syncing-the-gateway)
+  * [Enabling MQTT](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT)
   * [IFTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/IFTTT-Integration)
   * [Setting Up The Scheduler](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler)
