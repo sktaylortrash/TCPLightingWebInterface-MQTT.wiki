@@ -22,4 +22,4 @@ All Variables have comments describing their function extended descriptions will
 
 Variables related to [MQTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT), [IFTTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
 
-#### You are now ready to move on to [Syncing the Gateway](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Syncing-the-Gateway)
+#### You are now ready to move on to [Enabling MQTT](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT)
