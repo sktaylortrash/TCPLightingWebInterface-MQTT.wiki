@@ -13,7 +13,7 @@ $MQTT_prefix = "light";         	// Topic prefix for lights - ie light/<room-nam
 $ENABLE_HA_DISCO = 1;		        // Enable MQTT Publishing of Home Assistant Discovery Topics (1 = true, 0 = false)
 $HASSTopic_id = "homeassistant";	// Topic prefix for Home Assistant Discovery Topics - this must match with HASS
 ```
-## Python Script Generation
+## Python Subscriber Script Generation
 Once your lights are setup in TCP Connected bridge. You would run http://webInterfaceIP/MQTTGenerator.php  This will generate the python subscriber file mqtt_sub.py  - To run it you need the python modules - paho.mqtt.client and requests.  
 ### The generator only ever needs to be run again if you change the names of lights or add/remove bulbs
 
@@ -33,4 +33,22 @@ StandardInput=tty-force
 [Install]
 WantedBy=multi-user.target
 ```
+## Publishing External State Changes
+If you are only going to control lights using MQTT any states changed by MQTT should be published. Additionally the state topic is set to retained so that if the web interface is restarted the state of the bulbs should be retained as well.
 
+But if you might control the bulbs with the scheduler, the Web Interface or a phone app the states can get out of sync. As such there is a php page called mqttstate.php that will double check the current state of a bulb and update MQTT accordingly. I run it as a cron job every 5 minutes. 
+
+To create cron job login to your system. At the command line enter the following: `sudo crontab -e` - this will open the crontab editor.
+
+Once in the crontab, add the following line: (Adjust the URI to match your install
+
+`*/5 * * * * lynx -dump https://lighting.taylortrash.com/mqttstate.php`
+
+## Topics
+There are 4 topics for each bulb On/Off, State, Brightness, Brightness State. They follow the format of. Note the light prefix can be changed in config.inc.php
+```
+On/Off State: light/<room-name>/<light-name>/<UniqueBulbID>/status
+On/Off Command: light/<room-name>/<light-name>/<UniqueBulbID>/switch
+Brightness State: light/<room-name>/<light-name>/<UniqueBulbID>/brightness
+Brightness Command: light/<room-name>/<light-name>/<UniqueBulbID>/brightness/set
+```
