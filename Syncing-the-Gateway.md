@@ -7,4 +7,6 @@ All you should need to do at this point is hit the sync button on your gateway a
 
 If that doesn't work ensure you have made the [tcp.token file writeable](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Installation-for-Apache-on-Raspbian) and that the gateway ip is set in [config.inc.php](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/ConfigurationFileCustomization)
 
-#### You are now ready to move on to [Scheduler Configuration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler)
+At this point the Web Interface should be able to control your lights. If you are not interested in advanced features like MQTT, IFTT or scheduled scenes you can stop here. Otherwise: 
+
+#### You are now ready to move on to [Enabling MQTT](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT)
