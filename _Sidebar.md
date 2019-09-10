@@ -9,10 +9,5 @@
 * [Pi Setup Walk-through](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Raspberry-Pi-Setup)
    * [Standalone Server](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/StandalonePi)
    * [Multi-Use Server](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/MultiUsePi)
-* [Manufacturer Documentation](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Manufacturer-Documentation)
-  * [Bridge API Commands For Developer info](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Bridge-API-Commands---For-Developer-info)
 * Additional Project Information
   * [API Command List](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Project-API)
-
-
-* [Other Project Integrations](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/External-Project-Integrations)
