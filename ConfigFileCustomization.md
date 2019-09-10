@@ -7,7 +7,7 @@ To achieve local control of your lights generally only one variable must be edit
 
 Edit 192.168.1.TCP to be the address of TCP Connected Bridge
 
-If you want to test or only intend to use local control you can jump to [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#syncing-the-gateway)
+If you want to test or only intend to use local control you can jump to [Syncing the Gateway](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Installation#syncing-the-gateway)
 
 
 > Unless otherwise noted Variables are boolean values. (0 & 1)
@@ -18,8 +18,8 @@ All Variables have comments describing their function extended descriptions will
   * If you have completed the Advanced Server setup you will want to change this url to the one you defined in the virtual host setup i.e. http://lighting.local
 * `define("USE_TOKEN_FILE", 1);`
   * If you would rather not use an external file to hold the token set this value to 0
-  * When you run [the gateway sync](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#syncing-the-gateway) you will need to populate `define("TOKEN", "PASTE_TOKEN_HERE_IF_NOT_USING_TOKEN_FILE");` with the code that is generated
+  * When you run [the gateway sync](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Installation#syncing-the-gateway) you will need to populate `define("TOKEN", "PASTE_TOKEN_HERE_IF_NOT_USING_TOKEN_FILE");` with the code that is generated
 
-Variables related to [MQTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT), [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
+Variables related to [MQTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Enabling-MQTT), [IFTTT Integration](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
 
-#### You are now ready to move on to [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Syncing-the-Gateway)
+#### You are now ready to move on to [Syncing the Gateway](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT/wiki/Syncing-the-Gateway)
