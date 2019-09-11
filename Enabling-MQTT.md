@@ -45,12 +45,13 @@ Once in the crontab, add the following line: (Adjust the URI to match your insta
 `*/5 * * * * lynx -dump https://lighting.local/mqttstate.php`
 
 ## Topics
-There are 4 topics for each bulb On/Off, State, Brightness, Brightness State. They follow the format of. Note the light prefix can be changed in config.inc.php
+There are 5 topics for each bulb On/Off, State, Brightness, Brightness State & Availability. They follow the format of. Note the light prefix can be changed in config.inc.php
 ```
 On/Off State: light/<room-name>/<light-name>/<UniqueBulbID>/status
 On/Off Command: light/<room-name>/<light-name>/<UniqueBulbID>/switch
 Brightness State: light/<room-name>/<light-name>/<UniqueBulbID>/brightness
 Brightness Command: light/<room-name>/<light-name>/<UniqueBulbID>/brightness/set
+Availability: light/<room-name>/<light-name>/<UniqueBulbID>/LWT
 ```
 
 
