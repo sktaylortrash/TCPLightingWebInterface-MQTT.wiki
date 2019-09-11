@@ -8,6 +8,7 @@ These lights can easily be integrated into Home Assistant with YAML. For example
     command_topic: "light/RearEntrance/BackDoor/216773570733040739/switch"
     brightness_state_topic: "light/RearEntrance/BackDoor/216773570733040739/brightness"
     brightness_command_topic: "light/RearEntrance/BackDoor/216773570733040739/brightness/set"
+    availability_topic: "light/RearEntrance/BackDoor/216773570733040739/LWT"
     brightness_scale: 100
     qos: 0
     payload_on: "1"
