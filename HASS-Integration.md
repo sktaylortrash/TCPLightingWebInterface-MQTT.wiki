@@ -19,3 +19,21 @@ These lights can easily be integrated into Home Assistant with YAML. For example
 Additionally there is developmental support for HA MQTT Discovery. This is done through the php page mqttdiscovery.php As HA doesn't retain discovered devices on restart I have chosen to also run this page as a cron job every 5 minutes ie.
 
 `*/5 * * * * lynx -dump https://lighting.local/mqttdiscovery.php`
+
+## Trigger on HASS Startup
+One option to trigger discovery on HASS startup is through the use of a shell command and a startup automation.
+For example
+### Shell Command
+```
+shell_command:
+  ha_on: "curl -k 'https://lighting.local/mqttdiscovery.php' > /dev/null"
+```
+### Automation
+```
+- alias: Startup Discovery Trigger
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: shell_command.ha_on
+```
