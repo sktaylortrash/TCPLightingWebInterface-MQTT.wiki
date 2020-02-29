@@ -10,8 +10,10 @@ $MQTTpassword = "password";             // set your password
 $MQTTsub_id = "tcp-subscriber"; 	// make sure this is unique for connecting to your server - you could use uniqid()
 $MQTTpub_id = "tcp-publisher"; 		// make sure this is unique for connecting to your server - you could use uniqid()
 $MQTT_prefix = "light";         	// Topic prefix for lights - ie light/<room-name>/<light-name>/<UniqueBulbID>
+$MQTT_control = "tcp";			// Control topic identifier for host and script control ie control/<MQTT_control>
 $ENABLE_HA_DISCO = 1;		        // Enable MQTT Publishing of Home Assistant Discovery Topics (1 = true, 0 = false)
 $HASSTopic_id = "homeassistant";	// Topic prefix for Home Assistant Discovery Topics - this must match with HASS
+$HASSOnline = "hass/status";		// Topic Home Assistant publishes to, to announce its online
 ```
 ## Python Subscriber Script Generation
 Once your lights are setup in TCP Connected bridge. You would run http://lighting.local/MQTTGenerator.php  This will generate the python subscriber file mqtt_sub.py  - To run it you need the python modules - paho.mqtt.client and requests.  
