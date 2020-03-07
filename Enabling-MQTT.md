@@ -25,22 +25,20 @@ You can trigger the script however you like. I generally create a service for sc
 [Unit]
 Description=MQTT Sub
 After=multi-user.target
-Conflicts=getty@tty1.service
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/pi/mqtt_sub.py
-StandardInput=tty-force
+ExecStart=/usr/bin/python3 /home/pi/mqtt_sub.py > null
 
 [Install]
 WantedBy=multi-user.target
 ```
 ## Publishing External State Changes
-If you are only going to control lights using MQTT any states changed by MQTT should be published. Additionally the state topic is set to retained so that if the web interface is restarted the state of the bulbs should be retained as well.
+If you are only going to control lights using MQTT any states changed by MQTT should be published. Additionally, the state topic is set to retain so that if the web interface is restarted the state of the bulbs should be retained as well.
 
-But if you might control the bulbs with the scheduler, the Web Interface or a phone app the states can get out of sync. As such there is a php page called mqttstate.php that will double check the current state of a bulb and update MQTT accordingly. I run it as a cron job every 5 minutes. 
+But if you might control the bulbs with the scheduler, the Web Interface or a phone app the states can get out of sync. As such, there is a PHP page called mqttstate.php that will double-check the current state of a bulb and update MQTT accordingly. I run it as a cron job every 5 minutes. 
 
-To create cron job login to your system. At the command line enter the following: `sudo crontab -e` - this will open the crontab editor.
+To create a cron job, log in to your system. At the command line enter the following: `sudo crontab -e` - this will open the crontab editor.
 
 Once in the crontab, add the following line: (Adjust the URI to match your install
 
