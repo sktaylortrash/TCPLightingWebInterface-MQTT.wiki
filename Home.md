@@ -1,4 +1,4 @@
-# These Instructions Are Outdated AS PHP7 Is Not The Current Version
+# While this repo is still the codebase for this project. Manual installation is no longer the recommended method of installation.  Instead, it is recommended that you use the Docker version available at [https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT-Docker](https://github.com/sktaylortrash/TCPLightingWebInterface-MQTT-Docker)
 ![Get Re-Connected](https://user-images.githubusercontent.com/23568795/64637349-cee7f380-d3c0-11e9-9d80-8cfcd72414da.png)
 
 # Welcome to the TCPLightingWebInterface MQTT Edition wiki
